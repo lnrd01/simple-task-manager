@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(skyblue, lightcyan);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container {
+  background: #ff7824;
+
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+  border: #000000 solid 2px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #000000;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+  text-align: center;
+  margin-top: 0;
+}
+
+h2 {
+
+  color: #000000;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #6c63ff;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #5149d1;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+/* List styling */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex; /* Aligns text and button horizontally */
+  justify-content: space-between; /* Pushes button to the far right */
+  align-items: center; /* Centers items vertically */
+  background: #f9f9f9;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border-left: 4px solid #6c63ff;
+  color: #444;
+}
+
+li span {
+  flex: 1;
+  word-break: break-all;
+  margin-right: 10px;
+}
+
+/* Specific styling for the delete button */
+.delete-btn {
+  background-color: #ff4d4d;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+}
+
+.delete-btn:hover {
+  background-color: #e63939;
+}
